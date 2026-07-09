@@ -15,15 +15,15 @@ export const Footer: React.FC = () => {
               Join our newsletter. Ready to Experience the endless blockhain treasury?
             </p>
             <div className="mt-6 flex items-center gap-2">
-              <input 
-                type="email" 
-                placeholder="Enter email address" 
+              <input
+                type="email"
+                placeholder="Enter email address"
                 className="bg-card border border-white/10 rounded-full px-4 py-2.5 text-sm focus:outline-none focus:border-brand/50 text-white w-64"
               />
               <button className="btn-primary py-2.5 px-6">Subscribe</button>
             </div>
           </div>
-          
+
           <div className="flex gap-16 md:justify-end">
             <div>
               <h4 className="font-semibold mb-6">Product</h4>

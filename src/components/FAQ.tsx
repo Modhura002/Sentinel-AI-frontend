@@ -28,7 +28,7 @@ export const FAQ: React.FC = () => {
     <section id="faq" className="py-24 bg-[#0a0a0a]">
       <div className="max-w-3xl mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold mb-6">Frequently Asked <br/>Questions</h2>
+          <h2 className="text-3xl md:text-5xl font-bold mb-6">Frequently Asked <br />Questions</h2>
           <p className="text-textSecondary">Hear how our clients revolutionized their workflows.</p>
         </div>
 
@@ -36,7 +36,7 @@ export const FAQ: React.FC = () => {
           {faqs.map((faq, idx) => {
             const isOpen = openIdx === idx;
             return (
-              <div 
+              <div
                 key={idx}
                 className={`glass-card overflow-hidden transition-colors duration-300 ${isOpen ? 'border-white/20 bg-white/5' : 'border-white/5'}`}
               >
